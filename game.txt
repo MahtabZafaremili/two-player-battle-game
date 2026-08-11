@@ -1,0 +1,49 @@
+ user: 
+ hp:1000
+ mp=1500
+ mp limit: 1500
+ crit physical: 30
+ crit magical: 50
+ crit_defence:30
+ mp recovery:150
+ physical atk: 50
+ magical atk: 400
+ mp cast:300
+ DEF:300
+ crit def:30
+ user: 
+ hp:1500
+ mp=800
+ mp limit: 800
+ crit physical: 60
+ crit magical: 20
+ crit_defence:50
+ mp recovery:100
+ physical atk: 150
+ magical atk: 100
+ mp cast:100
+ DEF:200
+ crit def:50
+ physical attack couldn't be  occurred by 
+ magical attack couldn't be  occurred by 
+ magical attack was occurred by  and it was completely successful.and  lost 400 hp
+  due to player effective mp gain 150 mp
+ magical attack couldn't be  occurred by 
+ physical attack couldn't be  occurred by 
+ physical attack couldn't be  occurred by 
+ physical attack was occurred by  and it was completely successful and  lost 150 hp
+ physical attack couldn't be  occurred by 
+ magical attack couldn't be  occurred by 
+ physical attack couldn't be  occurred by 
+ magical attack was occurred by  and it was completely successful.and  lost 400 hp
+  due to player effective mp gain 150 mp
+ magical attack was occurred by  and it was completely successful.and  lost 400 hp
+  due to player effective mp gain 150 mp
+ physical attack couldn't be  occurred by 
+ magical attack couldn't be  occurred by 
+ physical attack couldn't be  occurred by 
+ physical attack from  was occurred and it was defended by  and  lost 150 hp
+ magical attack couldn't be  occurred by 
+  due to player effective mp gain 150 mp
+ physical attack couldn't be  occurred by 
+ round 1 is over ;Score:  :1  : 0
