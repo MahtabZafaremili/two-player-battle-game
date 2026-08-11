@@ -7,8 +7,7 @@ Even though it is an old project, I wanted to keep it somewhere safe because it 
 A PDF is also included in the repository, which explains the game, its instances, and how the project works.
 A game.txt file is also generated after each game, keeping a simple record of what happened during the match
 
-If you want to play the game, first run server.py. Then, open two separate terminals and run client.py in each terminal.
-
+If you want to play the game, first run server.py. Then, open two separate terminals and run client.py. 
 The rest is pretty straightforward: choose a character, connect with the other player, and start playing!
 
 ## Contributers
